@@ -1,0 +1,6 @@
+"contrast_id","geo_id","eset_index","benchmark_type","treatment","control_condition_name","case_condition_name","expected_direction_for_positive","use_paired_id","include_contrast","notes"
+"GSE19182_IFNalpha_vs_Control","GSE19182",1,"stimulation","IFNalpha","Control","IFNalpha","up",TRUE,TRUE,"GSE19182 panel-aware matched donor cytokine stimulation benchmark."
+"GSE19182_IFNbeta_vs_Control","GSE19182",1,"stimulation","IFNbeta","Control","IFNbeta","up",TRUE,TRUE,"GSE19182 panel-aware matched donor cytokine stimulation benchmark."
+"GSE19182_IFNgamma_vs_Control","GSE19182",1,"stimulation","IFNgamma","Control","IFNgamma","up",TRUE,TRUE,"GSE19182 panel-aware matched donor cytokine stimulation benchmark."
+"GSE19182_IL4_vs_Control","GSE19182",1,"stimulation","IL4","Control","IL4","up",TRUE,TRUE,"GSE19182 panel-aware matched donor cytokine stimulation benchmark."
+"GSE19182_IL13_vs_Control","GSE19182",1,"stimulation","IL13","Control","IL13","up",TRUE,TRUE,"GSE19182 panel-aware matched donor cytokine stimulation benchmark."

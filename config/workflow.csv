@@ -1,0 +1,6 @@
+parameter,value
+coarse_alpha_grid,"0,0.05,0.1,0.2,0.3,0.5,0.7,0.9"
+fine_alpha_grid,"0.075,0.1,0.125,0.15,0.175"
+seed_base,20260719
+bootstrap_seed,20260722
+bootstrap_replicates,100000
